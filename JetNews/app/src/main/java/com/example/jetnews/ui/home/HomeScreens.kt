@@ -118,6 +118,7 @@ import kotlinx.coroutines.runBlocking
 /**
  * The home screen displaying the feed along with an article details.
  */
+
 @Composable
 fun HomeFeedWithArticleDetailsScreen(
     uiState: HomeUiState,
