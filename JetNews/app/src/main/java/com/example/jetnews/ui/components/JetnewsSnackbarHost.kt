@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.dp
 /**
  * [SnackbarHost] that is configured for insets and large screens
  */
+
 @Composable
 fun JetnewsSnackbarHost(
     hostState: SnackbarHostState,
