@@ -51,6 +51,7 @@ import com.example.jetnews.model.Post
 import com.example.jetnews.ui.theme.JetnewsTheme
 import com.example.jetnews.ui.utils.BookmarkButton
 
+
 @Composable
 fun AuthorAndReadTime(post: Post, modifier: Modifier = Modifier) {
     Row(modifier) {
