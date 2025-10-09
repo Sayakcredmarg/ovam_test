@@ -22,6 +22,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 
+
 /**
  * Stateful composable that displays the Navigation route for the Interests screen.
  *
