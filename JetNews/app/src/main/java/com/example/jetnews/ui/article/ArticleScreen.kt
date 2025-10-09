@@ -65,7 +65,6 @@ import com.example.jetnews.ui.utils.FavoriteButton
 import com.example.jetnews.ui.utils.ShareButton
 import com.example.jetnews.ui.utils.TextSettingsButton
 import kotlinx.coroutines.runBlocking
-
 /**
  * Stateless Article Screen that displays a single post adapting the UI to different screen sizes.
  *

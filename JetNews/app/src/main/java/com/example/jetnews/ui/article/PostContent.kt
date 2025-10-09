@@ -75,7 +75,6 @@ import com.example.jetnews.model.Paragraph
 import com.example.jetnews.model.ParagraphType
 import com.example.jetnews.model.Post
 import com.example.jetnews.ui.theme.JetnewsTheme
-
 private val defaultSpacerSize = 16.dp
 
 @Composable
